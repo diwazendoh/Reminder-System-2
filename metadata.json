@@ -1,0 +1,5 @@
+{
+  "name": "Reminder System v2",
+  "description": "A high-visibility task management tool for hospital wards, featuring distinct room tracking and automatic timestamps.",
+  "requestFramePermissions": []
+}
